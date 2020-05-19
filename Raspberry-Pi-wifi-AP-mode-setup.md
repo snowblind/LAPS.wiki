@@ -50,6 +50,7 @@ address=/gw.wlan/192.168.4.1
 ```shell
 sudo nano /etc/hostapd/hostapd.conf
 ```
+Add the following to the file and save it:
 ```shell
 country_code=US
 interface=wlan0
@@ -67,9 +68,9 @@ rsn_pairwise=CCMP
 
 ```
 Notes: 
-- Please use the right country_code for your area [Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1)
-- RCHourGlass should show up in your phone as a connectable AP when done
-- The password will be raspberry unless you change it
+- Please use the right country_code for your area. [Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1)
+- RCHourGlass should show up in your phone as a connectable AP when done.
+- The password will be raspberry unless you change it.
 
 ### Reboot and see if you can access the RPI AP 
 ```shell
