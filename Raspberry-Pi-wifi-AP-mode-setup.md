@@ -68,5 +68,10 @@ rsn_pairwise=CCMP
 ```
 Notes: 
 - Please use the right country_code for your area [Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1)
-- RChourGlass should show up in your phone as a connectable AP when done
+- RCHourGlass should show up in your phone as a connectable AP when done
 - The password will be raspberry unless you change it
+
+### Reboot and see if you can access the RPI AP 
+```shell
+sudo systemctl reboot
+```
