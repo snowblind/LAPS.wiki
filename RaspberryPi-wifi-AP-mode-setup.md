@@ -8,7 +8,7 @@ eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.1.2  netmask 255.255.255.0  broadcast 192.168.1.255
 ```
 - Make sure your LAN IP does not start with 192.168.4 If it does you will have to change the IP address that start with 192.168.4 to 192.168.1 in the static wlan section and the /etc/dnsmasq.conf file.
-- Your LAN IP address could also start with 10. or 172.16. no need to change anything bellow 
+- Your LAN IP address could also start with 10. or 172.16. no need to change anything below 
 
 ### Update RPI
 ```shell
