@@ -25,7 +25,7 @@ sudo apt install dnsmasq
 ```shell
 sudo nano /etc/dhcpcd.conf
 ```
-Go to the end of the file and add the following:
+Go to the end of the file and add the following then save it:
 ```shell
 interface wlan0
     static ip_address=192.168.4.1/24
