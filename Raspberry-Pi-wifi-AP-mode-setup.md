@@ -31,3 +31,42 @@ interface wlan0
     static ip_address=192.168.4.1/24
     nohook wpa_supplicant
 ```
+### Configure the DHCP and DNS services for the wireless network
+
+```shell
+sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig
+sudo nano /etc/dnsmasq.conf
+```
+Add the following to the file and save it:
+```shell
+interface=wlan0 # Listening interface
+dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
+                # Pool of IP addresses served via DHCP
+domain=wlan     # Local wireless DNS domain
+address=/gw.wlan/192.168.4.1
+                # Alias for this router
+```
+### Configure the AP software
+```shell
+sudo nano /etc/hostapd/hostapd.conf
+```
+```shell
+country_code=US
+interface=wlan0
+ssid=RCHourGlass
+hw_mode=g
+channel=6
+macaddr_acl=0
+auth_algs=1
+ignore_broadcast_ssid=0
+wpa=2
+wpa_passphrase=raspberry
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP
+rsn_pairwise=CCMP
+
+```
+Notes: 
+Please use the right country_code for your area [Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1)
+RChourGlass should show up in your phone as a connectable AP when done
+The password will be raspberry unless you change it
